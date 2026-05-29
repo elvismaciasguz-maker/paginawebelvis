@@ -1,0 +1,27 @@
+.contenedor{
+
+    background-color: aquamarine;
+    padding: 1px;
+    margin: 1px;
+    border: 3px solid black;
+    display: flex;
+    height: 500px;
+}
+
+.caja{
+    background-color: aliceblue;
+    font-size: 40px;
+    padding: 1px;
+    border: 3px solid red;
+    margin:5px;
+    width: 400px;/*
+    height: 500px;*/
+    text-align: flex-end;
+    text-transform: capitalize;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff00de;
+    text-decoration: underline blue dotted;
+  /* este es un mensaje*/
+
+   
+    
+}
